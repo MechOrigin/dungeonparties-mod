@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "legendaries",
+	"version": "${version}",
+	"name": "Legendaries",
+	"description": "A new mod for Minecraft.",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "",
+		"sources": ""
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/legendaries/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.secretasain.legendaries.LegendariesMod"
+		],
+		"client": [
+			"com.secretasain.legendaries.LegendariesModClient"
+		]
+	},
+	"mixins": [
+		"legendaries.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.2",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	},
+	"suggests": {}
+}

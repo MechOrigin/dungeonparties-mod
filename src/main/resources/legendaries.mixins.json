@@ -1,0 +1,21 @@
+{
+	"required": true,
+	"package": "com.secretasain.legendaries.mixin",
+	"compatibilityLevel": "JAVA_17",
+	"mixins": [
+		"ExampleMixin",
+		"AnvilScreenHandlerMixin",
+		"LivingEntityMixin",
+		"ItemStackMixin",
+		"ItemStackRarityMixin",
+		"ItemStackAttributeMixin",
+		"PlayerEntityMixin",
+		"MiningToolItemMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
