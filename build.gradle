@@ -22,7 +22,7 @@ loom {
 	splitEnvironmentSourceSets()
 
 	mods {
-		"legendaries" {
+		"dungeonparties" {
 			sourceSet sourceSets.main
 			sourceSet sourceSets.client
 		}

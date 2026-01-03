@@ -1,9 +1,9 @@
 {
 	"schemaVersion": 1,
-	"id": "legendaries",
+	"id": "dungeonparties",
 	"version": "${version}",
-	"name": "Legendaries",
-	"description": "A new mod for Minecraft.",
+	"name": "Dungeon Parties",
+	"description": "A mod for creating and managing dungeon parties in Minecraft.",
 	"authors": [
 		"Me!"
 	],
@@ -12,18 +12,18 @@
 		"sources": ""
 	},
 	"license": "CC0-1.0",
-	"icon": "assets/legendaries/icon.png",
+	"icon": "assets/dungeonparties/icon.png",
 	"environment": "*",
 	"entrypoints": {
 		"main": [
-			"com.secretasain.legendaries.LegendariesMod"
+			"com.secretasain.dungeonparties.DungeonPartiesMod"
 		],
 		"client": [
-			"com.secretasain.legendaries.LegendariesModClient"
+			"com.secretasain.dungeonparties.DungeonPartiesModClient"
 		]
 	},
 	"mixins": [
-		"legendaries.mixins.json"
+		"dungeonparties.mixins.json"
 	],
 	"depends": {
 		"fabricloader": ">=0.18.2",
